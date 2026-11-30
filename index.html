@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>Lee Garden Six · Sim-BIM Agent</title>
+  <meta name="description" content="Watch Sim-BIM Agent turn building evidence into an interactive model of Lee Garden Six. English narration and captions.">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f8fa; color: #172334; font-family: Inter, "Segoe UI", system-ui, sans-serif; }
+    main { width: min(1200px, 94vw, calc((100svh - 150px) * 16 / 9)); min-width: min(94vw, 600px); margin: 0 auto; }
+    header, footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    header { min-height: 72px; }
+    header strong { font-size: 1.125rem; letter-spacing: -.025em; }
+    a { color: #254b96; text-underline-offset: .2em; }
+    video { display: block; width: 100%; aspect-ratio: 16/9; background: #121923; border-radius: 6px; box-shadow: 0 0 0 1px #17233420; }
+    footer { padding: 18px 0; align-items: flex-start; }
+    h1 { margin: 0 0 3px; font-size: 1.2rem; }
+    p { margin: 0; color: #536077; font-size: .875rem; }
+    button { font: inherit; cursor: pointer; border: 1px solid #adb8c9; background: #fff; color: #172334; border-radius: 5px; padding: 7px 13px; }
+    @media (max-width: 560px) { header { min-height: 60px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <strong>Sim-BIM Agent</strong>
+      <a href="https://github.com/CRIBE-Lab/Sim-BIM-Agent">← Project repository</a>
+    </header>
+    <video controls playsinline autoplay preload="metadata" poster="./media/lee-garden-six.jpg" aria-label="Lee Garden Six demonstration with English narration and captions">
+      <source src="./media/lee-garden-six-en.mp4" type="video/mp4">
+      <a href="./media/lee-garden-six-en.mp4">Open the MP4 video</a>
+    </video>
+    <footer>
+      <div>
+        <h1>Lee Garden Six</h1>
+        <p>2 min 27 sec · English narration and captions</p>
+      </div>
+      <button type="button" hidden>Enable sound</button>
+    </footer>
+  </main>
+  <script>
+    const video = document.querySelector('video');
+    const sound = document.querySelector('button');
+    video.addEventListener('volumechange', () => { sound.hidden = !video.muted; });
+    sound.addEventListener('click', () => {
+      video.muted = false;
+      video.play().catch(() => {});
+    });
+    video.play().catch(error => {
+      if (error.name === 'NotAllowedError') {
+        video.muted = true;
+        video.play().catch(() => {});
+      }
+    });
+  </script>
+</body>
+</html>
