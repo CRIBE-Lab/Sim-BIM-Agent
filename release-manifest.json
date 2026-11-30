@@ -1,9 +1,9 @@
 {
-  "domain_version": "domain-product-v1-4635d05ad2989bd55a71b8a2",
+  "domain_version": "domain-product-v1-20b430343d0729c3817e0d4e",
   "environment": "Rebuild with uv sync --frozen --no-dev --no-install-project; .venv is not payload",
   "files": {
     ".python-version": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
-    "README.md": "3a18562707202e5c74e12b14c2a450ac5df60d57031119a68bcc562e04258442",
+    "README.md": "2d577bcdcc800e9be946ef9db5b4b1b5a084e56e83a52800935d8df8127c4ce9",
     "Start.cmd": "af59d7bb248a2b3b976c7a84e041bc213b2198bdc1709fb3560a07e76df0d9ce",
     "config.example.json": "a83f6466a559e08d3b7524a4fb50e494829d1736654757153bdb2a87198a2fd6",
     "config.mesh.example.json": "b437b63432f9ad9dff790e6ab08ae8ca62c7266a7d8d39445717746555e60d78",
@@ -196,7 +196,7 @@
     "src/agent_runtime/accounting.py": "e00b1efc927a4d3de7ac796a9076757f232b64339bf09d52a5796e8a143afca1",
     "src/agent_runtime/adapter.py": "247752329ca7dbd45cb058b9a386426b331dce22801093c76fd869928bb56211",
     "src/agent_runtime/agent_registry.py": "25eda359e48aa353dc6b963673f11650bdf4c7c2c4eec4f744d1bb62359d2ebe",
-    "src/agent_runtime/agent_versions.json": "9d1d4b73ea21dbf7b34de6d78d25fd6076c835c852f21b659df2b7f17c3e490f",
+    "src/agent_runtime/agent_versions.json": "969f72b781c02b34f6196c6df1556fde8d672a94cf8dcd5a58088031d80a8cb9",
     "src/agent_runtime/anthropic.py": "6dfdf4b548232ed77cb9ba4d1a26ca737a2322cb3edfb10bccb2a1373e828e06",
     "src/agent_runtime/anthropic_binding.py": "7a7213186683cbd7a607d78f00c469a7dcec0d201cdc51ed44ac6fc2418431c1",
     "src/agent_runtime/budget.py": "e31d1fef46efd0a346fa70ae06beb056fa8074c3aa7207ddbf45c96acf224ae6",
@@ -311,7 +311,7 @@
       },
       "README.md": {
         "source": "product/README.md",
-        "source_sha256": "3a18562707202e5c74e12b14c2a450ac5df60d57031119a68bcc562e04258442",
+        "source_sha256": "2d577bcdcc800e9be946ef9db5b4b1b5a084e56e83a52800935d8df8127c4ce9",
         "transform": "identity"
       },
       "Start.cmd": {
@@ -1812,7 +1812,7 @@
       "schema_version": "sim-bim-product-profile.v1"
     },
     "schema_version": "sim-bim-product-projection.v1",
-    "source_commit": "8ec028e9b0e4b4ccfb3244276cb4fe915bcaf833",
+    "source_commit": "b768a1022ef12686c6457f5bfb8817a39258577b",
     "source_domain_version": "domain-v207-20261127",
     "source_registry_sha256": "db50cc5684dc698d0a4710686172d5214a024a01bc6dde1051a83b44e13c90e7",
     "source_runtime_version": "runtime-v74-20261127",
@@ -1824,7 +1824,7 @@
       "scripts/release/product_projection.py": "8eff77f06cef09f954b5512b9d176448d2b79d6287179e4aa4e49ba8bab1e6e2"
     }
   },
-  "runtime_version": "runtime-product-v1-4c6f7965f2349809e3400b90",
+  "runtime_version": "runtime-product-v1-ee4d26852a219614c7fb9d6c",
   "schema_version": "sim-bim-release.v1",
-  "source_commit": "8ec028e9b0e4b4ccfb3244276cb4fe915bcaf833"
+  "source_commit": "b768a1022ef12686c6457f5bfb8817a39258577b"
 }
